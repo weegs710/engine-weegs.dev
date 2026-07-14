@@ -93,9 +93,7 @@ and have the namespace id in the environment.
 
 ## license
 
-[MIT](LICENSE). the code is yours to learn from and reuse. the content under
-`content/` (my writing, notes, etc.) is mine -- please don't repost it as your
-own.
+[MIT](LICENSE). the code is yours to learn from and reuse.
 
 the bundled fonts under `fonts/` are third-party and keep their own licenses --
 see [fonts/NOTICE.md](fonts/NOTICE.md).
