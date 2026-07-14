@@ -1,0 +1,10 @@
+name = "weegs-dev"
+pages_build_output_dir = "."
+compatibility_date = "2024-04-01"
+
+# After running: wrangler kv namespace create GUESTBOOK
+# Paste the output id below, then add the same binding in:
+# Cloudflare dashboard > Pages > weegs-dev > Settings > Functions > KV namespace bindings
+[[kv_namespaces]]
+binding = "GUESTBOOK"
+id = "<YOUR_KV_NAMESPACE_ID>"

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>weegs.dev</title>
+    <link rel="icon" href="favicon.webp" type="image/webp" />
+    <link rel="stylesheet" href="eldritch.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="editor">
+      <div class="prompt-chrome">
+        <div class="prompt-l1">
+          <nav class="powerline-nav">
+            <a class="nav-seg nav-seg-logo" href="/">weegs.dev</a>
+            <a class="nav-seg active" href="/">home</a>
+            <a class="nav-seg" href="gaming.html">gaming</a>
+            <a class="nav-seg" href="stuff.html">my stuff</a>
+          </nav>
+          <div class="r-segments">
+            <span class="r-status">λ</span
+            ><span class="r-exectime"
+              ><span class="r-icon">&#xF254;</span
+              ><span id="loadtime">...</span></span
+            >
+          </div>
+        </div>
+        <div class="prompt-l2">
+          <span class="p-frame">╭─</span>
+          <span class="p-time" id="clock">--:--:--</span>
+          <span class="p-sep"> | </span>
+          <span class="p-date" id="datestamp"></span>
+          <span class="p-sep"> | </span><span class="p-icon">&#xF07B;</span
+          ><span class="p-sep"> in </span>
+          <span class="p-cwd">~</span>
+        </div>
+        <div class="prompt-l3">
+          <span
+            ><span class="p-frame">╰─</span><span class="p-arrow">❯</span></span
+          >
+        </div>
+      </div>
+
+      <main class="content">
+        <div class="content-inner">
+          <div class="tui-session" data-page="home">
+            <div class="tui-prompt-line">
+              <span class="p-arrow">❯</span><span class="cmd"> ls ~/</span>
+            </div>
+            <div class="tui-workspace">
+              <div class="tui-list">
+                <div class="tui-list-header">~/</div>
+                <div
+                  class="tui-item tui-item-folder"
+                  data-type="folder"
+                  data-path="content/news/"
+                >
+                  <span class="folder-arrow">+</span> news
+                </div>
+                <div class="tui-list-hint">
+                  <span class="key">j</span><span class="key">k</span> move
+                  &nbsp; <span class="key">l</span
+                  ><span class="key">↵</span> open &nbsp;
+                  <span class="key">h</span><span class="key">esc</span> back
+                </div>
+              </div>
+              <div class="tui-output-wrap">
+                <div class="tui-cmd-line" id="tui-cmd-line">
+                  <span class="p-arrow">❯</span>
+                  <span class="cmd" id="tui-cmd-text"></span>
+                </div>
+                <div id="tui-output"></div>
+                <div class="tui-empty-hint" id="tui-empty-hint">loading...</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="prompt-chrome.js"></script>
+    <script type="module" src="tui.js"></script>
+  </body>
+</html>
